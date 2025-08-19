@@ -47,12 +47,11 @@ const AboutSection = () => {
           <div className="relative">
             <Card className="overflow-hidden rounded-2xl shadow-2xl transform rotate-[-3deg] hover:rotate-0 transition-transform duration-500">
               <Image
-                src="https://placehold.co/600x700.png"
+                src="https://cdn.pixabay.com/photo/2015/01/08/18/25/desk-593327_1280.jpg"
                 alt="Savanna Creatives Team"
                 width={600}
                 height={700}
                 className="w-full h-auto object-cover"
-                data-ai-hint="team meeting"
               />
             </Card>
           </div>

@@ -17,22 +17,19 @@ const testimonials = [
     name: "Aisha Mohammed",
     title: "CEO, Kijiji Coffee",
     quote: "Savanna Edge transformed our brand. Their team's creativity and dedication are unparalleled. They truly understood our vision and brought it to life with stunning results.",
-    avatar: "https://placehold.co/100x100.png",
-    hint: "woman portrait"
+    avatar: "https://cdn.pixabay.com/photo/2018/01/15/07/52/woman-3083383_1280.jpg",
   },
   {
     name: "David Chen",
     title: "Founder, Zanzi Resorts",
     quote: "The website Savanna Edge developed for us has significantly boosted our bookings. It's not just beautiful; it's a powerful marketing tool. A pleasure to work with them.",
-    avatar: "https://placehold.co/100x100.png",
-    hint: "man portrait"
+    avatar: "https://cdn.pixabay.com/photo/2016/11/21/14/53/man-1845814_1280.jpg",
   },
   {
     name: "Fatima Juma",
     title: "Director, Twiga Logistics",
     quote: "Their data-driven approach to digital marketing delivered tangible results. Our online presence has never been stronger. Highly recommended for any business looking to grow.",
-    avatar: "https://placehold.co/100x100.png",
-    hint: "woman smiling"
+    avatar: "https://cdn.pixabay.com/photo/2014/11/30/14/11/cat-551554_1280.jpg",
   },
 ];
 
@@ -98,8 +95,7 @@ const TestimonialsSection = () => {
                         alt={testimonial.name}
                         width={100}
                         height={100}
-                        data-ai-hint={testimonial.hint}
-                        className="rounded-full mb-6 ring-4 ring-primary/20"
+                        className="rounded-full mb-6 ring-4 ring-primary/20 object-cover"
                       />
                       <blockquote className="text-xl lg:text-2xl font-medium mb-6 max-w-2xl">
                         "{testimonial.quote}"

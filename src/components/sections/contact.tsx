@@ -38,13 +38,12 @@ const ContactSection = () => {
       <div
         ref={ref}
         style={{
-            backgroundImage: "url('https://placehold.co/1920x400.png?text=.')",
+            backgroundImage: "url('https://cdn.pixabay.com/photo/2016/11/19/13/42/workshop-18392 workshop-1839270_1280.jpg')",
             backgroundAttachment: "fixed",
             backgroundPosition: "center",
             backgroundSize: "cover",
             backgroundRepeat: "no-repeat",
         }}
-        data-ai-hint="geometric pattern"
         className={cn(
           "relative text-center text-primary-foreground py-20 lg:py-32",
           animationClasses,

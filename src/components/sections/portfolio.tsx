@@ -12,26 +12,22 @@ const projects = [
   {
     title: "Kijiji Coffee",
     category: "Branding",
-    image: "https://placehold.co/600x400.png",
-    hint: "coffee beans"
+    image: "https://cdn.pixabay.com/photo/2017/08/02/22/04/coffee-2573428_1280.jpg",
   },
   {
     title: "Zanzi Resorts",
     category: "Web Design",
-    image: "https://placehold.co/600x400.png",
-    hint: "luxury resort"
+    image: "https://cdn.pixabay.com/photo/2016/11/18/17/23/container-1835978_1280.jpg",
   },
   {
     title: "Twiga Logistics",
     category: "Web App",
-    image: "https://placehold.co/600x400.png",
-    hint: "shipping containers"
+    image: "https://cdn.pixabay.com/photo/2017/06/20/22/14/man-2425121_1280.jpg",
   },
   {
     title: "Safari Adventures",
     category: "Marketing",
-    image: "https://placehold.co/600x400.png",
-    hint: "safari jeep"
+    image: "https://cdn.pixabay.com/photo/2016/09/23/12/03/jeep-1689626_1280.jpg",
   },
 ];
 
@@ -89,7 +85,6 @@ const PortfolioSection = () => {
                     alt={project.title}
                     width={600}
                     height={400}
-                    data-ai-hint={project.hint}
                     className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
