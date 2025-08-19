@@ -12,7 +12,7 @@ const projects = [
   {
     title: "Kijiji Coffee",
     category: "Branding",
-    image: "https://cdn.pixabay.com/photo/2017/08/02/22/04/coffee-2573428_1280.jpg",
+    image: "https://images.pexels.com/photos/1695052/pexels-photo-1695052.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
     "data-ai-hint": "coffee branding"
   },
   {
@@ -30,7 +30,7 @@ const projects = [
   {
     title: "Safari Adventures",
     category: "Marketing",
-    image: "https://cdn.pixabay.com/photo/2016/09/23/12/03/jeep-1689626_1280.jpg",
+    image: "https://images.pexels.com/photos/145537/pexels-photo-145537.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
     "data-ai-hint": "safari jeep"
   },
 ];
