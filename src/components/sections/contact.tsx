@@ -38,7 +38,7 @@ const ContactSection = () => {
       <div
         ref={ref}
         style={{
-            backgroundImage: "url('https://cdn.pixabay.com/photo/2016/11/19/13/42/workshop-18392 workshop-1839270_1280.jpg')",
+            backgroundImage: "url('https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')",
             backgroundAttachment: "fixed",
             backgroundPosition: "center",
             backgroundSize: "cover",
