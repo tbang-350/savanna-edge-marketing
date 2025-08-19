@@ -1,7 +1,9 @@
 "use client";
 
+import * as React from "react";
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import Autoplay from "embla-carousel-autoplay";
 import { cn } from "@/lib/utils";
 import {
   Carousel,
@@ -17,7 +19,7 @@ const testimonials = [
     name: "Aisha Mohammed",
     title: "CEO, Kijiji Coffee",
     quote: "Savanna Edge transformed our brand. Their team's creativity and dedication are unparalleled. They truly understood our vision and brought it to life with stunning results.",
-    avatar: "https://cdn.pixabay.com/photo/2018/01/15/07/52/woman-3083383_1280.jpg",
+    avatar: "https://images.pexels.com/photos/3763188/pexels-photo-3763188.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
   },
   {
     name: "David Chen",
@@ -36,6 +38,9 @@ const testimonials = [
 const TestimonialsSection = () => {
   const ref = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(false);
+  const plugin = React.useRef(
+    Autoplay({ delay: 5000, stopOnInteraction: true })
+  );
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -78,10 +83,13 @@ const TestimonialsSection = () => {
           </p>
         </div>
         <Carousel
+          plugins={[plugin.current]}
           opts={{
             align: "start",
             loop: true,
           }}
+          onMouseEnter={plugin.current.stop}
+          onMouseLeave={plugin.current.reset}
           className="w-full max-w-4xl mx-auto"
         >
           <CarouselContent>
@@ -95,7 +103,7 @@ const TestimonialsSection = () => {
                         alt={testimonial.name}
                         width={100}
                         height={100}
-                        className="rounded-full mb-6 ring-4 ring-primary/20 object-cover"
+                        className="rounded-full mb-6 ring-4 ring-primary/20 object-cover w-[100px] h-[100px]"
                       />
                       <blockquote className="text-xl lg:text-2xl font-medium mb-6 max-w-2xl">
                         "{testimonial.quote}"
