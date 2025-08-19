@@ -15,7 +15,7 @@ const HeroSection = () => {
         playsInline
         className="absolute z-0 w-auto min-w-full min-h-full max-w-none"
       >
-        <source src="https://placehold.co/1920x1080.mp4?text=Creative+Agency+Video" type="video/mp4" />
+        <source src="https://cdn.pixabay.com/video/2024/02/19/200854-912534571_large.mp4" type="video/mp4" />
         Your browser does not support the video tag.
       </video>
       <div className="relative z-20 container mx-auto px-4 sm:px-6 lg:px-8">

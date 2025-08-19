@@ -90,6 +90,15 @@ body {
   }
 }
 
+@layer utilities {
+    .text-shadow {
+      text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+    }
+    .text-shadow-lg {
+      text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+}
+
 @layer components {
   .btn-gradient {
     @apply text-accent-foreground bg-accent hover:opacity-90 transition-opacity;
