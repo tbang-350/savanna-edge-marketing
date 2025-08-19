@@ -1,23 +1,24 @@
 "use client";
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { ArrowDown } from 'lucide-react';
 
 const HeroSection = () => {
   return (
     <section id="home" className="relative h-screen flex items-center justify-center text-center text-white overflow-hidden">
-      <div className="absolute top-0 left-0 w-full h-full bg-black/60 z-10" />
-      <video
-        autoPlay
-        loop
-        muted
-        playsInline
-        className="absolute z-0 w-auto min-w-full min-h-full max-w-none"
-      >
-        <source src="https://cdn.pixabay.com/video/2024/02/19/200854-912534571_large.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
+      <div className="absolute top-0 left-0 w-full h-full z-0">
+        <Image
+          src="https://images.pexels.com/photos/1143511/pexels-photo-1143511.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+          alt="Creative process with paint"
+          layout="fill"
+          objectFit="cover"
+          className="grayscale"
+          data-ai-hint="artist painting"
+        />
+        <div className="absolute inset-0 bg-black/60" />
+      </div>
       <div className="relative z-20 container mx-auto px-4 sm:px-6 lg:px-8">
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-4 text-shadow-lg animate-fade-in-down">
           Crafting Digital Excellence
